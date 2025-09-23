@@ -24,7 +24,7 @@ for i = 1 to n
   t = 2 * t
 ```
 
-[your answer here]
+T(n) = 2n + 2n = 4n + 2 
 
 ---
 
@@ -40,7 +40,7 @@ for i = 1 to n
     s = s + i*j
 ```
 
-[your answer here]
+T(n) = 2n + 2n = 4n + 4
 
 ---
 
@@ -56,7 +56,7 @@ for i = 1 to n
       A[i, j, k] = A[i, j, k] + A[j, k, i] * A[k, i, j]
 ```
 
-[your answer here]
+T(n) = 3n + 4n + 3 + 2
 
 ---
 
@@ -74,7 +74,7 @@ for i = 1 to n
     s = s + t
 ```
 
-[your answer here]
+T(n) = 4n + 2n + 2n 
 
 ---
 
@@ -90,5 +90,5 @@ while (n > 1)
   n = n / 2
 ```
 
-[your answer here]
-
+T(n) 2n + 2n = 4n + 4
+ 
